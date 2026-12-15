@@ -10,6 +10,13 @@
         100% { transform: translate(-10px, 152px); opacity: 0; }
       }
     </style>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
   </defs>
 
   <!-- Row 1: 55 rain drops with staggered durations & delays -->
@@ -80,4 +87,7 @@
   <line class="d" x1="732" y1="0" x2="726" y2="20" stroke-width="0.8" style="animation:fall 0.9s -2.2s linear infinite;opacity:0.35"/>
   <line class="d" x1="820" y1="0" x2="814" y2="16" stroke-width="0.8" style="animation:fall 1.1s -0.8s linear infinite;opacity:0.35"/>
   <line class="d" x1="875" y1="0" x2="869" y2="13" stroke-width="0.8" style="animation:fall 1.3s -1.4s linear infinite;opacity:0.35"/>
+
+  <!-- Centered Name -->
+  <text x="450" y="72" text-anchor="middle" fill="#FF1A1A" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="8" filter="url(#glow)">PREETAM SHARMA</text>
 </svg>
